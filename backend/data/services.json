@@ -1,0 +1,32 @@
+[
+  {
+    "serviceName": "auth-service",
+    "cpu": 62,
+    "memory": 48,
+    "errorRate": 2.1
+  },
+  {
+    "serviceName": "payments-service",
+    "cpu": 35,
+    "memory": 55,
+    "errorRate": 1.4
+  },
+  {
+    "serviceName": "notifications-service",
+    "cpu": 44,
+    "memory": 39,
+    "errorRate": 0.9
+  },
+  {
+    "serviceName": "analytics-service",
+    "cpu": 51,
+    "memory": 63,
+    "errorRate": 3.2
+  },
+  {
+    "serviceName": "user-service",
+    "cpu": 29,
+    "memory": 41,
+    "errorRate": 0.5
+  }
+]
